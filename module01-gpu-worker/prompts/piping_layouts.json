@@ -1,0 +1,76 @@
+{
+  "project": "Piping Isometric Concept Generator",
+  "image_style": "black-and-white technical piping isometric illustration, clean white background, isometric 3D perspective, thin precise black lines, industrial engineering drafting aesthetic, no labels, no text, no dimensions",
+  "layouts": [
+    {
+      "id": "P001",
+      "name": "Straight pipe with elbow",
+      "components": ["straight pipe", "90-degree elbow"],
+      "nominal_diameter_mm": 50,
+      "prompt": "A simple horizontal industrial pipe with one 90-degree elbow turning upward."
+    },
+    {
+      "id": "P002",
+      "name": "U-shaped pipe",
+      "components": ["straight pipes", "two 90-degree elbows"],
+      "nominal_diameter_mm": 50,
+      "prompt": "An industrial pipe arranged into a U shape using two 90-degree elbows."
+    },
+    {
+    "id": "P003",
+    "name": "Z-shaped offset",
+    "components": ["straight pipes", "two 90-degree elbows"],
+    "nominal_diameter_mm": 80,
+    "prompt": "Industrial piping with a Z-shaped offset, two 90-degree elbows connecting three straight pipe sections."
+    },
+    {
+    "id": "P004",
+    "name": "T-junction",
+    "components": ["straight pipes", "tee fitting"],
+    "nominal_diameter_mm": 100,
+    "prompt": "A horizontal industrial pipe with one perpendicular branch connected by a tee fitting."
+    },
+    {
+    "id": "P005",
+    "name": "Valve assembly",
+    "components": ["straight pipe", "gate valve"],
+    "nominal_diameter_mm": 50,
+    "prompt": "A straight industrial pipe with a central manual gate valve and a circular handwheel."
+    },
+    {
+    "id": "P006",
+    "name": "Pipe reducer",
+    "components": ["large pipe", "concentric reducer", "small pipe"],
+    "nominal_diameter_mm": 100,
+    "prompt": "A horizontal industrial pipeline transitioning from a large pipe diameter to a smaller diameter through a concentric reducer."
+    },
+    {
+    "id": "P007",
+    "name": "Flanged connection",
+    "components": ["straight pipes", "two flanges", "bolted joint"],
+    "nominal_diameter_mm": 80,
+    "prompt": "Two straight industrial pipe sections joined by a pair of circular bolted flanges."
+    },
+    {
+    "id": "P008",
+    "name": "Vertical riser",
+    "components": ["horizontal pipe", "90-degree elbow", "vertical riser"],
+    "nominal_diameter_mm": 65,
+    "prompt": "An industrial horizontal pipe turning through a 90-degree elbow into a tall vertical pipe riser."
+    },
+    {
+    "id": "P009",
+    "name": "Branching network",
+    "components": ["main pipe", "two tee fittings", "two branch pipes"],
+    "nominal_diameter_mm": 100,
+    "prompt": "An industrial main pipeline with two tee junctions feeding two separate perpendicular pipe branches."
+    },
+    {
+    "id": "P010",
+    "name": "Multi-elbow assembly",
+    "components": ["straight pipes", "four 90-degree elbows"],
+    "nominal_diameter_mm": 80,
+    "prompt": "An industrial pipeline with four 90-degree elbows forming a stepped three-dimensional routing path."
+    }
+  ]
+}

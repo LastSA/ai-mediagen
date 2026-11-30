@@ -1,0 +1,6 @@
+git+https://github.com/huggingface/diffusers.git@08d5de30ed6ccde08f27ef2884e9c4c971cc3bbb
+transformers
+accelerate
+safetensors
+Pillow
+boto3

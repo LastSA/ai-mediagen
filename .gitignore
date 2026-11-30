@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# Model weights and caches
+.cache/
+models/
+*.safetensors
+*.ckpt
+
+# Temporary files
+.DS_Store
+.vscode/

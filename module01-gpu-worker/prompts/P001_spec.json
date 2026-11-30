@@ -1,0 +1,42 @@
+
+{
+  "id": "P001",
+  "name": "Straight pipe with elbow",
+  "units": "mm",
+  "nominal_diameter_mm": 50,
+  "nodes": [
+    {
+      "id": "N1",
+      "position": [0, 0, 0]
+    },
+    {
+      "id": "N2",
+      "position": [1000, 0, 0]
+    },
+    {
+      "id": "N3",
+      "position": [1000, 0, 500]
+    }
+  ],
+  "segments": [
+    {
+      "id": "S1",
+      "from": "N1",
+      "to": "N2",
+      "type": "straight_pipe"
+    },
+    {
+      "id": "S2",
+      "from": "N2",
+      "to": "N3",
+      "type": "straight_pipe"
+    }
+  ],
+  "fittings": [
+    {
+      "id": "F1",
+      "node": "N2",
+      "type": "90_degree_elbow"
+    }
+  ]
+}

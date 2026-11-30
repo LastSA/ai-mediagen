@@ -1,0 +1,29 @@
+
+{
+  "version": "1.0",
+  "purpose": "Evaluate AI-generated piping isometric concepts",
+  "models": [
+    "Qwen/Qwen-Image-2512",
+    "black-forest-labs/FLUX.2-klein-4B",
+    "Tongyi-MAI/Z-Image-Turbo"
+  ],
+  "criteria": {
+    "pipe_connectivity": 30,
+    "components_and_fittings": 25,
+    "isometric_geometry": 20,
+    "prompt_adherence": 15,
+    "visual_quality": 5,
+    "performance": 5
+  },
+  "scoring": {
+    "minimum": 0,
+    "maximum": 5,
+    "description": "Each criterion is scored from 0 to 5. Higher is better."
+  },
+  "requirements": {
+    "self_hostable": true,
+    "commercial_use_compatible": true,
+    "target_platform": "OpenShift",
+    "preferred_inference_engine": "vLLM or vLLM-Omni"
+  }
+}

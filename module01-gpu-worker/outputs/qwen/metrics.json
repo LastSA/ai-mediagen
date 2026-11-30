@@ -1,0 +1,66 @@
+{
+  "model": "Qwen/Qwen-Image-2512",
+  "model_load_s": 482.626614322,
+  "images": [
+    {
+      "id": "P001",
+      "seed": 42,
+      "generation_s": 10.667073259999938,
+      "prompt": "black-and-white technical piping isometric illustration, clean white background, isometric 3D perspective, thin precise black lines, industrial engineering drafting aesthetic, no labels, no text, no dimensions. A simple horizontal industrial pipe with one 90-degree elbow turning upward."
+    },
+    {
+      "id": "P002",
+      "seed": 43,
+      "generation_s": 9.909293610999953,
+      "prompt": "black-and-white technical piping isometric illustration, clean white background, isometric 3D perspective, thin precise black lines, industrial engineering drafting aesthetic, no labels, no text, no dimensions. An industrial pipe arranged into a U shape using two 90-degree elbows."
+    },
+    {
+      "id": "P003",
+      "seed": 44,
+      "generation_s": 9.939143394999974,
+      "prompt": "black-and-white technical piping isometric illustration, clean white background, isometric 3D perspective, thin precise black lines, industrial engineering drafting aesthetic, no labels, no text, no dimensions. Industrial piping with a Z-shaped offset, two 90-degree elbows connecting three straight pipe sections."
+    },
+    {
+      "id": "P004",
+      "seed": 45,
+      "generation_s": 9.950198701999966,
+      "prompt": "black-and-white technical piping isometric illustration, clean white background, isometric 3D perspective, thin precise black lines, industrial engineering drafting aesthetic, no labels, no text, no dimensions. A horizontal industrial pipe with one perpendicular branch connected by a tee fitting."
+    },
+    {
+      "id": "P005",
+      "seed": 46,
+      "generation_s": 9.9196525750001,
+      "prompt": "black-and-white technical piping isometric illustration, clean white background, isometric 3D perspective, thin precise black lines, industrial engineering drafting aesthetic, no labels, no text, no dimensions. A straight industrial pipe with a central manual gate valve and a circular handwheel."
+    },
+    {
+      "id": "P006",
+      "seed": 47,
+      "generation_s": 9.973199530999977,
+      "prompt": "black-and-white technical piping isometric illustration, clean white background, isometric 3D perspective, thin precise black lines, industrial engineering drafting aesthetic, no labels, no text, no dimensions. A horizontal industrial pipeline transitioning from a large pipe diameter to a smaller diameter through a concentric reducer."
+    },
+    {
+      "id": "P007",
+      "seed": 48,
+      "generation_s": 9.980366604999972,
+      "prompt": "black-and-white technical piping isometric illustration, clean white background, isometric 3D perspective, thin precise black lines, industrial engineering drafting aesthetic, no labels, no text, no dimensions. Two straight industrial pipe sections joined by a pair of circular bolted flanges."
+    },
+    {
+      "id": "P008",
+      "seed": 49,
+      "generation_s": 9.981819860999963,
+      "prompt": "black-and-white technical piping isometric illustration, clean white background, isometric 3D perspective, thin precise black lines, industrial engineering drafting aesthetic, no labels, no text, no dimensions. An industrial horizontal pipe turning through a 90-degree elbow into a tall vertical pipe riser."
+    },
+    {
+      "id": "P009",
+      "seed": 50,
+      "generation_s": 9.985606598000004,
+      "prompt": "black-and-white technical piping isometric illustration, clean white background, isometric 3D perspective, thin precise black lines, industrial engineering drafting aesthetic, no labels, no text, no dimensions. An industrial main pipeline with two tee junctions feeding two separate perpendicular pipe branches."
+    },
+    {
+      "id": "P010",
+      "seed": 51,
+      "generation_s": 10.002064566000058,
+      "prompt": "black-and-white technical piping isometric illustration, clean white background, isometric 3D perspective, thin precise black lines, industrial engineering drafting aesthetic, no labels, no text, no dimensions. An industrial pipeline with four 90-degree elbows forming a stepped three-dimensional routing path."
+    }
+  ]
+}
