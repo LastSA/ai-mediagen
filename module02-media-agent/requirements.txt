@@ -1,0 +1,7 @@
+pydantic-ai-slim[openai]==2.81.0
+openai==3.68.0
+pydantic==2.13.4
+Pillow==13.0.0
+python-dotenv==1.2.2
+nebius-serverless==0.2.1
+requests==2.34.2

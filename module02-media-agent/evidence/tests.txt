@@ -1,0 +1,39 @@
+test_endpoint_selection (test_module.Agents.test_endpoint_selection) ... Executing <Task pending name='Task-2' coro=<Agents.test_endpoint_selection() running at /home/user/ai-mediagen/module02-media-agent/tests/test_module.py:173> wait_for=<Future pending cb=[Task.task_wakeup()] created at /usr/local/lib/python3.13/asyncio/base_events.py:460> cb=[_run_until_complete_cb() at /usr/local/lib/python3.13/asyncio/base_events.py:181] created at /usr/local/lib/python3.13/asyncio/runners.py:101> took 0.111 seconds
+TOOL CALL start_endpoint
+TOOL CALL generate_image
+TOOL CALL stop_endpoint
+ok
+test_finally_after_endpoint_error (test_module.Agents.test_finally_after_endpoint_error) ... TOOL CALL start_endpoint
+ok
+test_limits_and_no_reroll (test_module.Agents.test_limits_and_no_reroll) ... TOOL CALL generate_qwen
+TOOL CALL review_images
+TOOL CALL generate_qwen
+TOOL CALL review_images
+TOOL CALL generate_qwen
+TOOL CALL review_images
+ok
+test_no_self_approval (test_module.Agents.test_no_self_approval) ... ok
+test_retry_then_pass (test_module.Agents.test_retry_then_pass) ... TOOL CALL review_images
+TOOL CALL generate_qwen
+TOOL CALL review_images
+TOOL CALL review_images
+TOOL CALL generate_qwen
+TOOL CALL review_images
+ok
+test_six_prompts_refused_then_four (test_module.Agents.test_six_prompts_refused_then_four) ... TOOL CALL generate_keyframe_options
+TOOL CALL generate_keyframe_options
+ok
+test_model_mapping_and_judge_prompt (test_module.Official.test_model_mapping_and_judge_prompt) ... ok
+test_authorization (test_module.Rules.test_authorization) ... ok
+test_card_budget_and_gate (test_module.Rules.test_card_budget_and_gate) ... ok
+test_cloud_specs_and_failed_job_cleanup (test_module.Rules.test_cloud_specs_and_failed_job_cleanup) ... ok
+test_dynamic_worker_and_integrity (test_module.Rules.test_dynamic_worker_and_integrity) ... generated 0 in 2.2787000034441007e-05 seconds
+ok
+test_files (test_module.Rules.test_files) ... ok
+test_invalid_verdicts (test_module.Rules.test_invalid_verdicts) ... ok
+test_metrics (test_module.Rules.test_metrics) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.543s
+
+OK

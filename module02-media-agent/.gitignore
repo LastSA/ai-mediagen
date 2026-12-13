@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+runs/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.gguf
+*.pem
+*.key
+credentials*
+*.log
+.ruff_cache/

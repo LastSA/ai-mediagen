@@ -1,0 +1,46 @@
+{
+  "question": 4,
+  "passes": 2,
+  "of": 3,
+  "judge": "zai-org/GLM-5.3-Flash",
+  "transport": "openrouter",
+  "rows": [
+    {
+      "image": "02-first-image.png",
+      "rep": 1,
+      "verdict": "PASS",
+      "reference": "PASS",
+      "problems": [],
+      "fix": "No changes needed. The image clearly shows the golden telescope on a tripod, snow-covered ground, and a starry night sky with a nebula swirl. Wrapped presents and decorated (star-topped) trees are present, and there are no people or faces anywhere in the image. The whimsical children's-book style matches the brief.",
+      "seconds": 3.79,
+      "input_tokens": 711,
+      "output_tokens": 250
+    },
+    {
+      "image": "2b_gift_under_stars.webp",
+      "rep": 1,
+      "verdict": "RETRY",
+      "reference": "RETRY",
+      "problems": [
+        "A child (a girl with red curly hair and a visible face) is shown using the telescope \u2014 this violates the 'Must not show: people or faces' rule.",
+        "Because the person is present, the telescope reads as a hand-held prop rather than the standalone telescope on the snow described in the brief."
+      ],
+      "fix": "Regenerate the scene with no characters at all: the brass telescope standing on a tripod planted in the snow, seen from behind or empty of any figure. Keep the starry night sky, snowy ground, and whimsical children's-book watercolor style, and add the small decorated Christmas tree and wrapped presents beside the telescope as described in the brief. Explicitly include \"no people, no faces, no characters\" in the prompt to prevent the child from reappearing.",
+      "seconds": 4.34,
+      "input_tokens": 1719,
+      "output_tokens": 505
+    },
+    {
+      "image": "h100_k01_illustration.png",
+      "rep": 1,
+      "verdict": "PASS",
+      "reference": "RETRY",
+      "problems": [],
+      "fix": "No changes needed. The image clearly shows a large telescope on a tripod, snow-covered ground, and a starry night sky, plus decorated Christmas trees and wrapped presents in a whimsical children's-book style. No people or faces are visible.",
+      "seconds": 2.01,
+      "input_tokens": 711,
+      "output_tokens": 210
+    }
+  ],
+  "elapsed_s": 10.2
+}

@@ -1,0 +1,30 @@
+{
+  "tool_calls": [],
+  "elapsed_s": 72.94211527999994,
+  "question": 4,
+  "mode": "cpu_substitute",
+  "judge": "Qwen3-VL-4B-Instruct-Q4_K_M",
+  "short_brief": true,
+  "count": 2,
+  "denominator": 3,
+  "trials": [
+    {
+      "name": "02-first-image.png",
+      "rep": 1,
+      "verdict": "PASS",
+      "full_reference": "PASS"
+    },
+    {
+      "name": "2b_gift_under_stars.webp",
+      "rep": 1,
+      "verdict": "RETRY",
+      "full_reference": "RETRY"
+    },
+    {
+      "name": "h100_k01_illustration.png",
+      "rep": 1,
+      "verdict": "PASS",
+      "full_reference": "RETRY"
+    }
+  ]
+}

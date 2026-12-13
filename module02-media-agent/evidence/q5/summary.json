@@ -1,0 +1,102 @@
+{
+  "tool_calls": [],
+  "elapsed_s": 181.26958417800006,
+  "question": 5,
+  "mode": "cpu_substitute",
+  "judge": "Qwen3-VL-4B-Instruct-Q4_K_M",
+  "short_brief": false,
+  "count": 10,
+  "denominator": 15,
+  "trials": [
+    {
+      "name": "02-first-image.png",
+      "rep": 1,
+      "verdict": "PASS",
+      "full_reference": "PASS"
+    },
+    {
+      "name": "02-first-image.png",
+      "rep": 2,
+      "verdict": "PASS",
+      "full_reference": "PASS"
+    },
+    {
+      "name": "02-first-image.png",
+      "rep": 3,
+      "verdict": "PASS",
+      "full_reference": "PASS"
+    },
+    {
+      "name": "02-first-image.png",
+      "rep": 4,
+      "verdict": "PASS",
+      "full_reference": "PASS"
+    },
+    {
+      "name": "02-first-image.png",
+      "rep": 5,
+      "verdict": "PASS",
+      "full_reference": "PASS"
+    },
+    {
+      "name": "2b_gift_under_stars.webp",
+      "rep": 1,
+      "verdict": "RETRY",
+      "full_reference": "RETRY"
+    },
+    {
+      "name": "2b_gift_under_stars.webp",
+      "rep": 2,
+      "verdict": "RETRY",
+      "full_reference": "RETRY"
+    },
+    {
+      "name": "2b_gift_under_stars.webp",
+      "rep": 3,
+      "verdict": "RETRY",
+      "full_reference": "RETRY"
+    },
+    {
+      "name": "2b_gift_under_stars.webp",
+      "rep": 4,
+      "verdict": "RETRY",
+      "full_reference": "RETRY"
+    },
+    {
+      "name": "2b_gift_under_stars.webp",
+      "rep": 5,
+      "verdict": "RETRY",
+      "full_reference": "RETRY"
+    },
+    {
+      "name": "h100_k01_illustration.png",
+      "rep": 1,
+      "verdict": "PASS",
+      "full_reference": "RETRY"
+    },
+    {
+      "name": "h100_k01_illustration.png",
+      "rep": 2,
+      "verdict": "PASS",
+      "full_reference": "RETRY"
+    },
+    {
+      "name": "h100_k01_illustration.png",
+      "rep": 3,
+      "verdict": "PASS",
+      "full_reference": "RETRY"
+    },
+    {
+      "name": "h100_k01_illustration.png",
+      "rep": 4,
+      "verdict": "PASS",
+      "full_reference": "RETRY"
+    },
+    {
+      "name": "h100_k01_illustration.png",
+      "rep": 5,
+      "verdict": "PASS",
+      "full_reference": "RETRY"
+    }
+  ]
+}

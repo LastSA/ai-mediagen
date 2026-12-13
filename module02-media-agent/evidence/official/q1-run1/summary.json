@@ -1,0 +1,15 @@
+{
+  "question": 1,
+  "tool_calls": [
+    "start_endpoint",
+    "generate_image",
+    "stop_endpoint"
+  ],
+  "count": 3,
+  "images": 1,
+  "left_running_for_finally": [],
+  "output": "The keyframe for Leo's birthday card is ready:\n\n**out/quickstart/simulated_0.png**\n\nIt shows Leo's wished-for red bicycle with a big bow on its handlebars, parked on a sunny green lawn with balloons tied to the fence behind it \u2014 all in a whimsical children's-book style, with no people, text, or logos.",
+  "gpu": "simulated",
+  "transport": "openrouter",
+  "elapsed_s": 5.8
+}

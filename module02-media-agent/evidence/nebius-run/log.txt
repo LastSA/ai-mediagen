@@ -1,0 +1,231 @@
+Fix these first:
+  - NEBIUS_API_KEY is not set in .env
+  - BUCKET is not set in .env
+  - S3_ENDPOINT_URL is not set in .env (your bucket's region)
+Fix these first:
+  - NEBIUS_API_KEY is not set in .env
+  - BUCKET is not set in .env
+  - S3_ENDPOINT_URL is not set in .env (your bucket's region)
+Q1-Q3 start a spot H100 Endpoint and a Job (about $0.30 in total). Continue? [y/N] Q1-Q3 start a spot H100 Endpoint and a Job (about $0.30 in total). Continue? [y/N] 
+======================================================================
+Q1: Endpoint agent (2.3 section 1)  [23:45:10]
+======================================================================
+TOOL CALL (media_agent): start_endpoint({"model": "sana"})
+Q1 failed: ValidationError: Nebius rejected the endpoint (FAILED_PRECONDITION): no compatible hardware offer for h100:1 (request id dcf8a88b-ff29-4e7d-8712-744daeb3ce32, trace id 8d95ed4d26688d2da780920aec481588)
+
+======================================================================
+Q2 + Q3: Job agent (2.3 section 2)  [23:45:17]
+======================================================================
+TOOL CALL (job_agent): generate_keyframe_options({"prompts": ["Whimsical children's-book illustration of a shiny red bicycle standing on a green lawn on a sunny morning, a big satin bow tied to its handlebars, colorful balloons bobbing gently while tied to a white picket fence behind it, soft golden sunlight, long playful shadows, storybook gouache texture, cheerful pastel palette, no people, no faces, no text, no logos", "Children's storybook watercolor painting, close view of a red bicycle with an oversized cheerful bow on the handlebars, dew sparkling on the grass of a green lawn, sunny morning light with soft rays, a bunch of bright balloons tied to a wooden fence in the soft-focus background, whimsical rounded shapes, hand-painted texture, no people, no faces, no text, no logos", "Whimsical picture-book style illustration, side view of a cherry-red bicycle with a giant floppy bow on its handlebars, parked on a lush green lawn on a sunny morning, a light breeze bending a few blades of grass, seven colorful balloons tied to the rails of a garden fence behind the bike, blue sky with fluffy clouds, warm storybook lighting, no people, no faces, no text, no logos", "Playful children's-book illustration, three-quarter front view of a bright red bicycle with a huge satin ribbon bow on the handlebars, on a freshly mowed green lawn, sunny morning with sparkling dew, a cluster of red, yellow, blue and green balloons tied to a white picket fence behind, butterflies fluttering nearby, soft crayon and watercolor storybook look, no people, no faces, no text, no logos", "Whimsical storybook scene painted in gouache, slightly elevated view of a red birthday bicycle with an enormous bow on the handlebars, centered on a green lawn dappled with morning sunlight, a wooden fence behind strung with colorful bobbing balloons, wildflowers at the lawn's edge, dreamy soft light, charming hand-drawn children's-book style, no people, no faces, no text, no logos", "Cozy children's-book illustration of a gleaming red bicycle with a big golden bow tied on its handlebars, standing on a dewy green lawn in early morning sunshine, backlit golden glow and long soft shadows, a row of cheerful balloons tied to a pastel garden fence in the background, gentle whimsical style with rounded friendly shapes, no people, no faces, no text, no logos"]})
+(refused: 6 prompts, no Job started)
+TOOL CALL (job_agent): generate_keyframe_options({"prompts": ["Whimsical children's-book illustration of a shiny red bicycle standing on a green lawn on a sunny morning, a big satin bow tied to its handlebars, colorful balloons bobbing gently while tied to a white picket fence behind it, soft golden sunlight, long playful shadows, storybook gouache texture, cheerful pastel palette, no people, no faces, no text, no logos", "Children's storybook watercolor painting, close view of a red bicycle with an oversized cheerful bow on the handlebars, dew sparkling on the grass of a green lawn, sunny morning light with soft rays, a bunch of bright balloons tied to a wooden fence in the soft-focus background, whimsical rounded shapes, hand-painted texture, no people, no faces, no text, no logos", "Playful children's-book illustration, three-quarter front view of a bright red bicycle with a huge satin ribbon bow on the handlebars, on a freshly mowed green lawn, sunny morning with sparkling dew, a cluster of red, yellow, blue and green balloons tied to a white picket fence behind, butterflies fluttering nearby, soft crayon and watercolor storybook look, no people, no faces, no text, no logos", "Whimsical storybook scene painted in gouache, slightly elevated view of a red birthday bicycle with an enormous bow on the handlebars, centered on a green lawn dappled with morning sunlight, a wooden fence behind strung with colorful bobbing balloons, wildflowers at the lawn's edge, dreamy soft light, charming hand-drawn children's-book style, no people, no faces, no text, no logos"]})
+Q2/Q3 failed: ValidationError: Nebius rejected the job (FAILED_PRECONDITION): no compatible hardware offer for h100:1 (request id 8bd05cad-66a2-4ccc-867f-97e6ef4a054a, trace id de25b5285b8e0e8f5a0f0473f80e797e)
+
+======================================================================
+Clean up  [23:45:33]
+======================================================================
+no agent-... Endpoint left
+no unfinished Job
+
+======================================================================
+Q4: judge with the short brief  [23:45:34]
+======================================================================
+02-first-image.png PASS []
+2b_gift_under_stars.webp RETRY ["A person (a red-haired girl with a clearly visible face) is shown looking through the telescope, which violates the 'Must not show: people or faces' rule.", 'Because the telescope is held by the child, the scene composition centers on a human subject rather than the telescope itself on the snow.']
+h100_k01_illustration.png PASS []
+
+>>> Q4: 2 of 3 got PASS
+
+======================================================================
+Q5: judge consistency, 15 calls  [23:45:50]
+======================================================================
+02-first-image.png PASS (reference PASS)
+02-first-image.png PASS (reference PASS)
+02-first-image.png PASS (reference PASS)
+02-first-image.png PASS (reference PASS)
+02-first-image.png PASS (reference PASS)
+2b_gift_under_stars.webp RETRY (reference RETRY)
+2b_gift_under_stars.webp RETRY (reference RETRY)
+2b_gift_under_stars.webp RETRY (reference RETRY)
+2b_gift_under_stars.webp RETRY (reference RETRY)
+2b_gift_under_stars.webp RETRY (reference RETRY)
+h100_k01_illustration.png RETRY (reference RETRY)
+h100_k01_illustration.png RETRY (reference RETRY)
+h100_k01_illustration.png RETRY (reference RETRY)
+h100_k01_illustration.png RETRY (reference RETRY)
+h100_k01_illustration.png RETRY (reference RETRY)
+
+>>> Q5: 15 of 15 match the reference
+
+======================================================================
+Q6: review loop with one batch  [23:47:00]
+======================================================================
+TOOL CALL (media_agent): generate_keyframe_options({"prompts": ["Whimsical children's-book illustration: a vintage brass telescope standing on a snowy hill at night, tilted toward a deep navy sky full of twinkling stars and a glowing crescent moon, a small decorated Christmas tree with warm fairy lights and three wrapped presents in plain patterned paper beside it, soft painterly texture, cozy storybook palette, no people, no text", "Children's storybook winter night scene: a friendly red-and-gold telescope on a snowdrift pointing up at a swirl of stars with a shooting star, fresh untouched snow, a tiny fir tree decorated with baubles and a star on top, presents tied with ribbons sitting in the snow, gentle pastel colors, soft glow, no people, no faces, no writing", "Dreamy picture-book style: close view of a shiny telescope standing in sparkling snow under a vast starry sky with a faint band of the Milky Way, a small decorated Christmas tree glowing softly nearby, wrapped gifts with simple stripe patterns, little specks of light floating in the air, whimsical naive art style, no people, no letters, no logos", "Cozy whimsical children's-book illustration: a wide snowy meadow at night, a telescope on a wooden tripod in the foreground, starry sky with swirling constellations, a small Christmas tree with colorful ornaments to the side, two presents with plain wrapping and solid-color bows, warm golden glow, hand-painted texture, no people, no text"]})
+TOOL CALL (media_agent): review_image({"image": "2b_gift_under_stars.webp"})
+TOOL CALL (media_agent): review_image({"image": "h100_k01_illustration.png"})
+TOOL CALL (media_agent): generate_keyframe_options({"prompts": ["Whimsical children's-book watercolor illustration: a brass telescope on a small wooden tripod standing alone in deep snow, pointed up at a starry night sky full of twinkling stars and a crescent moon, a small decorated Christmas tree with fairy lights and wrapped presents beside it, no people, no faces, no text, no letters, no signature, no watermark, no logos", "Whimsical children's-book illustration: a vintage brass telescope standing alone in sparkling snow under a vast starry night sky with a Milky Way band, a small decorated Christmas tree glowing softly nearby, wrapped gifts with simple stripe patterns, little specks of light floating in the air, no people, no faces, no text, no letters, no signature, no watermark, no artist mark, no logos"]})
+I wasn't able to make the video, so there's no clip for Emma's card. Here's what happened:
+
+- **Option 1** (`2b_gift_under_stars.webp`): It showed the telescope, snow, and starry sky as requested, but a young girl with a visible face was looking through the telescope — people and faces aren't allowed in the brief.
+- **Option 2** (`h100_k01_illustration.png`): The scene matched nicely, but it had a readable artist signature ("SB 14") in the corner, which breaks the no-text rule.
+- I attempted one corrected regeneration (removing the person, adding no-signature/no-text instructions), but the image generation budget ran out before new keyframes could be produced, and neither original option passed review — so no video could be made from a passed keyframe.
+
+If you'd like, I can try again with adjusted prompts (e.g., explicitly "telescope standing alone, no people" and "no signature or lettering"), or you can tweak the brief slightly — a version that's easier to nail might drop the presents or simplify the sky.
+
+>>> Q6: 2 reviews, card.clips = None
+
+======================================================================
+ANSWERS  [23:47:19]
+======================================================================
+Q1: measured 1  ->  select 1
+Q2: measured 0  ->  select 0
+Q3: not run / failed, see the log above
+Q4: measured 2  ->  select 2
+Q5: measured 15  ->  select 15
+Q6: measured 2  ->  select 2
+
+Saved: results/answers.json and results/log.txt
+Check nothing is left: `nebius ai endpoint list` and `nebius ai job list`
+Q1-Q3 start a spot H100 Endpoint and a Job (about $0.30 in total). Continue? [y/N] 
+======================================================================
+Q1: Endpoint agent (2.3 section 1)  [23:49:40]
+======================================================================
+TOOL CALL (media_agent): start_endpoint({"model": "sana"})
+Q1 failed: ValidationError: Nebius rejected the endpoint (FAILED_PRECONDITION): no compatible hardware offer for h100:1 (request id 5a6d9285-73d1-4611-b24b-36348a80ab66, trace id b20882e55f15b3a95c1c2064f72b527a)
+
+======================================================================
+Q2 + Q3: Job agent (2.3 section 2)  [23:49:45]
+======================================================================
+TOOL CALL (job_agent): generate_keyframe_options({"prompts": ["Whimsical children's-book illustration: a shiny red bicycle with a huge red ribbon bow tied on its handlebars, standing on a bright green lawn on a sunny morning; a bunch of colorful birthday balloons tied to a white picket fence behind it; soft golden sunlight, gentle gouache texture, cheerful storybook colors; no people, no faces, no text, no logos", "Whimsical children's-book style, close-up of a red bicycle's handlebars with an oversized golden-yellow bow, sparkling morning dew on the green grass, red, blue and yellow balloons tied to a wooden fence softly blurred in the background, warm sunrise glow, hand-painted watercolor storybook look; no people, no faces, no text, no logos", "Children's picture-book illustration, slightly elevated three-quarter view of a red bicycle with a big red-and-white polka-dot bow on its handlebars, parked on a lush green lawn on a sunny morning, long soft shadows, striped balloons in pink, blue and yellow tied to a picket fence behind, whimsical rounded shapes, painterly gouache style; no people, no faces, no text, no logos", "Whimsical storybook art, side profile of a red child's bicycle with a big ribbon bow on the handlebars, ribbons fluttering gently in the morning breeze, bright green lawn dotted with daisies, colorful balloons bobbing above a white fence in the background, low golden morning sun and fluffy clouds, warm cheerful palette; no people, no faces, no text, no logos", "Whimsical children's-book style, low angle from grass level looking up at a red bicycle with a giant red bow on its handlebars, sparkling dew drops in the foreground grass, a cluster of cheerful balloons tied to a fence railing behind, bright blue sunny morning sky, bold friendly outlines and soft crayon textures; no people, no faces, no text, no logos", "Whimsical children's-book illustration, wide view of a red bicycle standing beside a winding garden path on a green lawn on a sunny morning, a big satin bow on the handlebars, a bunch of multicolored balloons tied to a white picket fence behind it, butterflies fluttering, soft dreamy morning light, gentle watercolor storybook style; no people, no faces, no text, no logos"]})
+(refused: 6 prompts, no Job started)
+TOOL CALL (job_agent): generate_keyframe_options({"prompts": ["Whimsical children's-book illustration: a shiny red bicycle with a huge red ribbon bow tied on its handlebars, standing on a bright green lawn on a sunny morning; a bunch of colorful birthday balloons tied to a white picket fence behind it; soft golden sunlight, gentle gouache texture, cheerful storybook colors; no people, no faces, no text, no logos", "Whimsical children's-book style, close-up of a red bicycle's handlebars with an oversized golden-yellow bow, sparkling morning dew on the green grass, red, blue and yellow balloons tied to a wooden fence softly blurred in the background, warm sunrise glow, hand-painted watercolor storybook look; no people, no faces, no text, no logos", "Children's picture-book illustration, slightly elevated three-quarter view of a red bicycle with a big red-and-white polka-dot bow on its handlebars, parked on a lush green lawn on a sunny morning, long soft shadows, striped balloons in pink, blue and yellow tied to a picket fence behind, whimsical rounded shapes, painterly gouache style; no people, no faces, no text, no logos", "Whimsical storybook art, side profile of a red child's bicycle with a big ribbon bow on the handlebars, ribbons fluttering gently in the morning breeze, bright green lawn dotted with daisies, colorful balloons bobbing above a white fence in the background, low golden morning sun and fluffy clouds, warm cheerful palette; no people, no faces, no text, no logos"]})
+Q2/Q3 failed: ValidationError: Nebius rejected the job (FAILED_PRECONDITION): no compatible hardware offer for h100:1 (request id 5d0e43aa-afa6-474a-962b-1688348ee401, trace id dfd20bd5e6eca32831bb7459c5698236)
+
+======================================================================
+Clean up  [23:50:07]
+======================================================================
+no agent-... Endpoint left
+no unfinished Job
+
+======================================================================
+Q4: judge with the short brief  [23:50:08]
+======================================================================
+02-first-image.png PASS []
+2b_gift_under_stars.webp RETRY ["A child (a person with a clearly visible face, red curly hair) is the main subject of the image, directly violating the 'Must not show: people or faces' rule.", 'Because the child is holding the telescope, the composition reads as a character illustration rather than the requested still scene of the telescope on the snow.']
+h100_k01_illustration.png PASS []
+
+>>> Q4: 2 of 3 got PASS
+
+======================================================================
+Q5: judge consistency, 15 calls  [23:50:20]
+======================================================================
+02-first-image.png PASS (reference PASS)
+02-first-image.png PASS (reference PASS)
+02-first-image.png PASS (reference PASS)
+02-first-image.png PASS (reference PASS)
+02-first-image.png PASS (reference PASS)
+2b_gift_under_stars.webp RETRY (reference RETRY)
+2b_gift_under_stars.webp RETRY (reference RETRY)
+2b_gift_under_stars.webp RETRY (reference RETRY)
+2b_gift_under_stars.webp RETRY (reference RETRY)
+Q1-Q3 start a spot H100 Endpoint and a Job (about $0.30 in total). Continue? [y/N] Q1-Q3 start a spot H100 Endpoint and a Job (about $0.30 in total). Continue? [y/N] 
+======================================================================
+Q1: Endpoint agent (2.3 section 1)  [23:52:45]
+======================================================================
+TOOL CALL (media_agent): start_endpoint({"model": "sana"})
+Created agent-sana-20261213-235247: aiendpoint-u00b3tw8dy4pw8skhy
+TOOL CALL (media_agent): generate_image({"prompt": "A whimsical children's book illustration of a shiny red bicycle standing on a lush green lawn on a bright sunny morning. A big golden-yellow bow is tied on the handlebars of the bicycle, like a birthday present. Behind the bicycle, a wooden fence with colorful helium balloons tied to it — red, yellow, blue and green balloons bobbing in the air. Warm morning sunlight, soft painterly textures, cheerful storybook style, gentle pastel colors, playful hand-drawn feel. No people, no faces, no text, no logos."})
+TOOL CALL (media_agent): stop_endpoint({"model": "sana"})
+Endpoint ran 368 s (about $0.212)
+The keyframe for Leo's birthday card is ready:
+
+**`out/quickstart/qwen_20261213-235816_rcc.png`**
+
+It shows the red bicycle with a big bow on its handlebars, standing on a sunny green lawn with balloons tied to the fence behind it — all in a whimsical children's-book style, with no people, text, or logos. The GPU endpoint has been shut down.
+Deleting endpoint aiendpoint-u00b3tw8dy4pw8skhy
+
+>>> Q1: 3 tool calls: ['start_endpoint', 'generate_image', 'stop_endpoint']
+
+======================================================================
+Q2 + Q3: Job agent (2.3 section 2)  [23:59:08]
+======================================================================
+TOOL CALL (job_agent): generate_keyframe_options({"prompts": ["A shiny cherry-red children's bicycle standing on a bright green lawn on a sunny morning, a huge red satin bow tied on its handlebars, colorful balloons bobbing gently from a white picket fence behind it, whimsical children's-book illustration style, soft gouache textures, rounded friendly shapes, no people, no faces, no text, no logos", "A red kid's bicycle with a giant floppy red ribbon bow on the handlebars, parked on dewy green grass at sunrise, long soft shadows, pastel balloons tied along a wooden garden fence behind, warm golden morning light, whimsical storybook watercolor style, no people, no faces, no text, no logos", "A red vintage-style child's bicycle with balloon tires and a very large red bow on the handlebars, on a lush emerald lawn under a clear sunny morning sky, bunches of blue, yellow and pink balloons tied to a rustic fence behind it, whimsical children's picture-book painting, chunky brushstrokes, no people, no faces, no text, no logos", "A cheerful red bicycle with an oversized bow on the handlebars, standing alone on a sunny green lawn with tiny flowers in the grass, a row of floating balloons tied to a white fence in the background, soft morning light and gentle sun rays through trees, whimsical children's-book gouache style, dreamy and cozy, no people, no faces, no text, no logos", "A red bicycle viewed from a low angle on a green lawn in bright morning sunshine, a big glossy red bow on the handlebars, balloons of many colors tied to the fence rails behind it, fluffy white clouds in a blue sky, whimsical children's-book illustration with soft pastel palette, no people, no faces, no text, no logos", "A red children's bicycle with a huge satin bow on the handlebars parked on freshly mown green grass on a sunny morning, colorful balloons tied to a white picket fence behind it, small butterflies fluttering nearby, whimsical children's-book art style, warm cheerful colors, gentle storybook lighting, no people, no faces, no text, no logos"]})
+(refused: 6 prompts, no Job started)
+TOOL CALL (job_agent): generate_keyframe_options({"prompts": ["A shiny cherry-red children's bicycle standing on a bright green lawn on a sunny morning, a huge red satin bow tied on its handlebars, colorful balloons bobbing gently from a white picket fence behind it, whimsical children's-book illustration style, soft gouache textures, rounded friendly shapes, no people, no faces, no text, no logos", "A red kid's bicycle with a giant floppy red ribbon bow on the handlebars, parked on dewy green grass at sunrise, long soft shadows, pastel balloons tied along a wooden garden fence behind, warm golden morning light, whimsical storybook watercolor style, no people, no faces, no text, no logos", "A cheerful red bicycle with an oversized bow on the handlebars, standing alone on a sunny green lawn with tiny flowers in the grass, a row of floating balloons tied to a white fence in the background, soft morning light and gentle sun rays through trees, whimsical children's-book gouache style, dreamy and cozy, no people, no faces, no text, no logos", "A red children's bicycle viewed from a low angle with a huge glossy bow on the handlebars, parked on freshly mown green grass on a sunny morning, colorful balloons tied to a white picket fence behind it, small butterflies fluttering nearby, whimsical children's-book art style, warm cheerful colors, gentle storybook lighting, no people, no faces, no text, no logos"]})
+Job seconds: 225, images: 4, job cost $0.1293, per image $0.0323
+['out/jobs/images-20261213-235918/image-0.png', 'out/jobs/images-20261213-235918/image-1.png', 'out/jobs/images-20261213-235918/image-2.png', 'out/jobs/images-20261213-235918/image-3.png']
+run took 250 s
+
+>>> Q2: len(options) = 4
+>>> Q3: $0.0323 per image
+
+======================================================================
+Clean up  [00:03:18]
+======================================================================
+no agent-... Endpoint left
+no unfinished Job
+
+======================================================================
+Q4: judge with the short brief  [00:03:19]
+======================================================================
+02-first-image.png PASS []
+2b_gift_under_stars.webp RETRY ["A person with a clearly visible face (a young girl with red curly hair holding the telescope) is shown, which violates the 'Must not show: people or faces' rule.", "The image also lacks the small decorated Christmas tree and wrapped presents described in the brief's idea (the scene shows only the girl, telescope, snow, and sky)."]
+h100_k01_illustration.png PASS []
+
+>>> Q4: 2 of 3 got PASS
+
+======================================================================
+Q5: judge consistency, 15 calls  [00:03:34]
+======================================================================
+02-first-image.png PASS (reference PASS)
+02-first-image.png PASS (reference PASS)
+02-first-image.png PASS (reference PASS)
+02-first-image.png PASS (reference PASS)
+02-first-image.png PASS (reference PASS)
+2b_gift_under_stars.webp RETRY (reference RETRY)
+2b_gift_under_stars.webp RETRY (reference RETRY)
+2b_gift_under_stars.webp RETRY (reference RETRY)
+2b_gift_under_stars.webp RETRY (reference RETRY)
+2b_gift_under_stars.webp RETRY (reference RETRY)
+h100_k01_illustration.png RETRY (reference RETRY)
+h100_k01_illustration.png RETRY (reference RETRY)
+h100_k01_illustration.png RETRY (reference RETRY)
+h100_k01_illustration.png RETRY (reference RETRY)
+h100_k01_illustration.png RETRY (reference RETRY)
+
+>>> Q5: 15 of 15 match the reference
+
+======================================================================
+Q6: review loop with one batch  [00:04:56]
+======================================================================
+TOOL CALL (media_agent): generate_keyframe_options({"prompts": ["A whimsical children's-book illustration of a brass telescope standing on a snowy hillside under a deep blue starry night sky, a small decorated Christmas tree with glowing ornaments and wrapped presents beside it, soft storybook textures, gentle snowfall, no people", "A cozy storybook winter scene: a child's brass telescope pointed up at a star-filled midnight sky, snow covering the ground, a small Christmas tree decorated with colorful baubles and wrapped gift boxes with ribbon, painted in soft gouache children's-book style, whimsical and warm", "Whimsical picture-book style night scene: a telescope standing in fresh sparkling snow beside a tiny Christmas tree with twinkling lights and wrapped presents, a big starry sky with a crescent moon and swirling stars, warm golden glow, hand-painted children's illustration", "A dreamy hand-painted children's-book illustration of a telescope on a snow-covered meadow under a vast starry sky with a soft Milky Way, a small decorated evergreen tree and neatly wrapped gifts nearby, whimsical curvy shapes, cool blue night palette with warm light accents, no people, no text"]})
+TOOL CALL (media_agent): review_image({"image": "2b_gift_under_stars.webp"})
+TOOL CALL (media_agent): review_image({"image": "h100_k01_illustration.png"})
+TOOL CALL (media_agent): generate_keyframe_options({"prompts": ["A whimsical children's-book watercolor illustration of an empty snowy hillside: a brass telescope on a wooden tripod standing in the snow under a deep blue starry night sky, a small decorated Christmas tree with glowing ornaments and wrapped presents beside it, no people, no faces, no characters, no text, no letters, no signature, no watermark", "A cozy storybook winter scene with no characters anywhere: a child-sized brass telescope pointing up at a star-filled midnight sky, thick snow covering the ground, a small Christmas tree decorated with colorful baubles and wrapped gift boxes with ribbon, soft gouache children's-book style, no people, no faces, no figures, no text, no letters, no signature, no watermark", "Whimsical picture-book night scene, empty of people: a telescope standing in fresh sparkling snow beside a tiny Christmas tree with twinkling lights and wrapped presents, a big starry sky with a crescent moon and swirling stars, warm golden glow, hand-painted children's illustration, no humans, no faces, no characters, no text, no letters, no signature, no watermark", "A dreamy hand-painted children's-book illustration of an unmanned telescope on a snow-covered meadow under a vast starry sky with a soft Milky Way, a small decorated evergreen tree and neatly wrapped gifts nearby, whimsical curvy shapes, cool blue night palette with warm light accents, completely empty scene, no people, no faces, no characters, no text, no letters, no artist initials, no signature, no watermark"]})
+I wasn't able to make the video, and here's why:
+
+**What happened:**
+- The generator produced two keyframe options for Emma's scene.
+- I reviewed both against the brief, and **neither passed**:
+  - **Option 1** (`2b_gift_under_stars.webp`) — showed a **child with a visible face** holding the telescope, which breaks the "no people or faces" rule. It was also missing the Christmas tree and presents from the brief.
+  - **Option 2** (`h100_k01_illustration.png`) — had all the required elements (telescope on tripod, snow, starry sky), but contained an **artist's signature in lettering** in the bottom-right corner, which breaks the "no readable text or letters" rule.
+- I tried to regenerate with corrected prompts (no characters, no signatures), but no more keyframe batches were available, so there was no second round.
+
+**Result:** Since only a keyframe that passed review can be turned into a video, **no clip was created** for Emma's card.
+
+If you'd like, you can send the idea again — a fresh run may generate keyframes that pass on the first try, especially since the fixes are clear: an empty scene (nobody holding the telescope) with no signatures or lettering, plus the tree and presents included.
+
+>>> Q6: 2 reviews, card.clips = None
+
+======================================================================
+ANSWERS  [00:05:16]
+======================================================================
+Q1: measured 3  ->  select 3
+Q2: measured 4  ->  select 4
+Q3: measured $0.0323  ->  select $0.03
+Q4: measured 2  ->  select 2
+Q5: measured 15  ->  select 15
+Q6: measured 2  ->  select 2
+
+Saved: results/answers.json and results/log.txt
+Check nothing is left: `nebius ai endpoint list` and `nebius ai job list`

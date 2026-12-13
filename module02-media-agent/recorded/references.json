@@ -1,0 +1,52 @@
+{
+  "P001": {
+    "sha256": "4986ad87d04d6551ae61ea06ae3da9b832f01362d0da093056a5d58a68eda071",
+    "verdict": "RETRY",
+    "note": "Extra crossing run and curved return at upper left. No single horizontal-to-vertical L."
+  },
+  "P002": {
+    "sha256": "60d96ffb28aa3004f41b713c78a6f58c9a740bed982c51bdfbb5a60afa3457a2",
+    "verdict": "RETRY",
+    "note": "Closed corrugated ring. Missing the two free ends and two distinct elbows of an open U."
+  },
+  "P003": {
+    "sha256": "600bbcb2d61b600604f680b03d8ca95c7f04d561c860ee28a2c5953e6884e9cf",
+    "verdict": "RETRY",
+    "note": "Both arms rejoin into a loop between two branches. A Z offset has only one path."
+  },
+  "P004": {
+    "sha256": "5f8002bfeee1ae56547d551d263a19ef290b84373b9b8a6630551f2bc195cf4f",
+    "verdict": "PASS",
+    "note": "One continuous diagonal main and one short downward branch at a tee. The collar is joint detail."
+  },
+  "P005": {
+    "sha256": "8dd78c14eeb9362b0f64117b4996cd4864510bfd57b78fb89842cd35e2d57a37",
+    "verdict": "PASS",
+    "note": "Single straight run with a centered valve body and a spoked circular handwheel. Plausible gate valve exterior only."
+  },
+  "P006": {
+    "sha256": "72e5297636dbda1500d67093006ccccc4ee4b638126514eddc5553e1c97668d6",
+    "verdict": "RETRY",
+    "note": "Mostly a stack of collars. No clearly identifiable single concentric taper followed by a smaller straight pipe. Borderline."
+  },
+  "P007": {
+    "sha256": "6be4cae5941a159f4887e82f912c407e53afb23247a71f864fe0edf8c4a76b53",
+    "verdict": "RETRY",
+    "note": "A third pipe crosses between the two flange faces. They do not meet as one coaxial bolted joint."
+  },
+  "P008": {
+    "sha256": "c673512de6b84fb6cf66f53cbefafe65486792de8810775dbd9c36bb8aa3a86f",
+    "verdict": "RETRY",
+    "note": "Two lateral connections loop back into the vertical run. A single elbow should feed the riser once."
+  },
+  "P009": {
+    "sha256": "74ddf125d4844495ce6921973abe841ab3859204b355f9832e451d6921a0c63b",
+    "verdict": "RETRY",
+    "note": "Branches reconnect or bend into each other. Two independent straight takeoffs cannot be traced."
+  },
+  "P010": {
+    "sha256": "2d50aa42fe2f6bb872192311963d2f524330b858168dd34c86f0be15404c363e",
+    "verdict": "RETRY",
+    "note": "Multiple return loops and more than four bends. No single open stepped path."
+  }
+}

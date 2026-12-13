@@ -1,0 +1,21 @@
+{
+  "question": 2,
+  "tool_calls": [
+    "generate_keyframe_options",
+    "generate_keyframe_options"
+  ],
+  "refused_batch_sizes": [
+    6
+  ],
+  "jobs": 1,
+  "images": 4,
+  "output": [
+    "out/jobs/simulated/image-0.png",
+    "out/jobs/simulated/image-1.png",
+    "out/jobs/simulated/image-2.png",
+    "out/jobs/simulated/image-3.png"
+  ],
+  "gpu": "simulated",
+  "transport": "openrouter",
+  "elapsed_s": 12.8
+}

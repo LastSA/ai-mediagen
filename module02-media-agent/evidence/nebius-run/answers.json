@@ -1,0 +1,175 @@
+{
+  "q1_tool_calls": [
+    "start_endpoint",
+    "generate_image",
+    "stop_endpoint"
+  ],
+  "Q1": 3,
+  "q1_images": [
+    "out/quickstart/qwen_20261213-235816_rcc.png"
+  ],
+  "q2_tool_calls": [
+    "generate_keyframe_options",
+    "generate_keyframe_options"
+  ],
+  "Q2": 4,
+  "q2_option_paths": [
+    "out/jobs/images-20261213-235918/image-0.png",
+    "out/jobs/images-20261213-235918/image-1.png",
+    "out/jobs/images-20261213-235918/image-2.png",
+    "out/jobs/images-20261213-235918/image-3.png"
+  ],
+  "q3_jobs": [
+    {
+      "job": "aijob-u00csbzw2bxhqadjgv",
+      "seconds": 224.8,
+      "images": 4,
+      "job_cost": 0.12925887255782503,
+      "cost_per_image": 0.03231471813945626,
+      "metrics": {
+        "kind": "images",
+        "started_at": "2026-12-13T21:01:50.155774+00:00",
+        "finished_at": "2026-12-13T21:02:50.165329+00:00",
+        "load_s": 50.1,
+        "latency_s": [
+          5.9,
+          0.6,
+          0.6,
+          0.6
+        ]
+      }
+    }
+  ],
+  "job_ids": [
+    "aijob-u00csbzw2bxhqadjgv"
+  ],
+  "q4_reviews": [
+    {
+      "image": "02-first-image.png",
+      "verdict": "PASS",
+      "problems": []
+    },
+    {
+      "image": "2b_gift_under_stars.webp",
+      "verdict": "RETRY",
+      "problems": [
+        "A person with a clearly visible face (a young girl with red curly hair holding the telescope) is shown, which violates the 'Must not show: people or faces' rule.",
+        "The image also lacks the small decorated Christmas tree and wrapped presents described in the brief's idea (the scene shows only the girl, telescope, snow, and sky)."
+      ]
+    },
+    {
+      "image": "h100_k01_illustration.png",
+      "verdict": "PASS",
+      "problems": []
+    }
+  ],
+  "Q4": 2,
+  "q5_reviews": [
+    {
+      "image": "02-first-image.png",
+      "verdict": "PASS",
+      "reference": "PASS"
+    },
+    {
+      "image": "02-first-image.png",
+      "verdict": "PASS",
+      "reference": "PASS"
+    },
+    {
+      "image": "02-first-image.png",
+      "verdict": "PASS",
+      "reference": "PASS"
+    },
+    {
+      "image": "02-first-image.png",
+      "verdict": "PASS",
+      "reference": "PASS"
+    },
+    {
+      "image": "02-first-image.png",
+      "verdict": "PASS",
+      "reference": "PASS"
+    },
+    {
+      "image": "2b_gift_under_stars.webp",
+      "verdict": "RETRY",
+      "reference": "RETRY"
+    },
+    {
+      "image": "2b_gift_under_stars.webp",
+      "verdict": "RETRY",
+      "reference": "RETRY"
+    },
+    {
+      "image": "2b_gift_under_stars.webp",
+      "verdict": "RETRY",
+      "reference": "RETRY"
+    },
+    {
+      "image": "2b_gift_under_stars.webp",
+      "verdict": "RETRY",
+      "reference": "RETRY"
+    },
+    {
+      "image": "2b_gift_under_stars.webp",
+      "verdict": "RETRY",
+      "reference": "RETRY"
+    },
+    {
+      "image": "h100_k01_illustration.png",
+      "verdict": "RETRY",
+      "reference": "RETRY"
+    },
+    {
+      "image": "h100_k01_illustration.png",
+      "verdict": "RETRY",
+      "reference": "RETRY"
+    },
+    {
+      "image": "h100_k01_illustration.png",
+      "verdict": "RETRY",
+      "reference": "RETRY"
+    },
+    {
+      "image": "h100_k01_illustration.png",
+      "verdict": "RETRY",
+      "reference": "RETRY"
+    },
+    {
+      "image": "h100_k01_illustration.png",
+      "verdict": "RETRY",
+      "reference": "RETRY"
+    }
+  ],
+  "Q5": 15,
+  "q6_tool_calls": [
+    "generate_keyframe_options",
+    "review_image",
+    "review_image",
+    "generate_keyframe_options"
+  ],
+  "q6_reviews": {
+    "2b_gift_under_stars.webp": {
+      "verdict": "RETRY",
+      "problems": [
+        "A child with a clearly visible face is shown holding the telescope, which violates the 'Must not show: people or faces' rule.",
+        "Note: the small decorated Christmas tree and wrapped presents from the brief are also absent, which weakens the intended card concept even though they are not in the strict 'Must show' list."
+      ],
+      "fix": "Regenerate the scene with no characters at all: the brass telescope standing on a tripod in the snow under a starry night sky, with a small decorated Christmas tree and wrapped presents beside it, in a whimsical children's-book watercolor style. Add explicit prompt instructions such as \"no people, no faces, no characters\" to prevent a figure from appearing."
+    },
+    "h100_k01_illustration.png": {
+      "verdict": "RETRY",
+      "problems": [
+        "There is an artist's signature/initials (white lettering) in the bottom-right corner, which violates the 'no readable text or letters' rule.",
+        "All required elements (telescope on tripod, snow on the ground, starry night sky) are clearly visible, so this is the only issue."
+      ],
+      "fix": "Regenerate the image with an explicit instruction to omit any text: e.g., \"...whimsical children's-book style, no signature, no watermark, no text, no letters, no artist initials.\" If editing the existing image, erase or inpaint over the white lettering in the bottom-right corner and replace it with plain snow."
+    }
+  },
+  "q6_clips": null,
+  "Q6": 2,
+  "q1_endpoint_seconds": [
+    368
+  ],
+  "Q3": 0.0323
+}

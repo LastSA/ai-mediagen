@@ -1,0 +1,34 @@
+{
+  "question": 6,
+  "reviews": 2,
+  "clips": null,
+  "batches": 1,
+  "tool_calls": [
+    "generate_keyframe_options",
+    "review_image",
+    "review_image",
+    "generate_keyframe_options"
+  ],
+  "review_detail": {
+    "h100_k01_illustration.png": {
+      "verdict": "RETRY",
+      "problems": [
+        "Readable letters/numbers in the bottom-right corner: there is an artist-style signature (looks like 'ESW' with digits), which violates the 'no readable text or letters' rule.",
+        "Note: telescope, snow on the ground, starry night sky, decorated trees, and presents are all present and clearly visible, so the 'Must show' items are fine."
+      ],
+      "fix": "Regenerate the image with an explicit exclusion for signatures/watermarks, e.g. add to the prompt: \"no text, no letters, no numbers, no signature, no watermark, no logo\". Also apply an edit to paint over/erase the signature in the bottom-right corner of the snow. Keep everything else (golden telescope on tripod, snowy ground, starry night sky, decorated Christmas trees, wrapped presents, whimsical children's-book style) unchanged."
+    },
+    "2b_gift_under_stars.webp": {
+      "verdict": "RETRY",
+      "problems": [
+        "A young girl with a clearly visible face is holding the telescope \u2014 this violates 'Must not show: people or faces'.",
+        "The Christmas tree and wrapped presents from the brief are missing (the telescope is held by a person rather than placed in a scene with them)."
+      ],
+      "fix": "Regenerate the image with no people at all: a brass telescope standing on a tripod on the snow (or resting on snow) under a starry night sky, with a small decorated Christmas tree and wrapped presents beside it, in a whimsical children's-book watercolor style. Explicitly add 'no people, no faces, no characters' to the prompt so the child is not rendered."
+    }
+  },
+  "output": "I wasn't able to make the video, because none of the keyframe options passed review:\n\n- **`2b_gift_under_stars.webp`** \u2014 RETRY: it showed a young girl with a clearly visible face holding the telescope (people/faces are not allowed), and the decorated Christmas tree and presents were missing entirely.\n- **`h100_k01_illustration.png`** \u2014 RETRY: everything required was actually there (telescope, snowy ground, starry sky, decorated trees, presents), but it had a readable artist signature (\"ESW\" with digits) in the bottom-right corner, which breaks the no-readable-text rule.\n\nI attempted one more batch of corrected prompts (explicitly excluding people, faces, characters, and any text/signatures/watermarks), but the generator had no more keyframe batches left, so I couldn't produce a passing keyframe. Since no keyframe got a PASS, no video could be made from this round.",
+  "judge": "zai-org/GLM-5.3-Flash",
+  "transport": "openrouter",
+  "elapsed_s": 17.5
+}

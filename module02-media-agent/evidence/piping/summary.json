@@ -1,0 +1,133 @@
+{
+  "tool_calls": [],
+  "elapsed_s": 593.918969443,
+  "judge": "Qwen3-VL-4B-Instruct-Q4_K_M",
+  "source": "Module 1 PNGs",
+  "trials": [
+    {
+      "id": "P001",
+      "reference": "RETRY",
+      "reason": "The illustration depicts a complex junction of multiple pipes, not a simple horizontal pipe with one 90-degree elbow. The visual contains multiple crossings, occluded connections, and non-continuous paths, violating the brief's requirement for a single continuous path or specified branches. Fittings are visually plausible but the arrangement is not a simple branch. The isometric perspective is consistent, but the presence of multiple intersecting pipes and occluded crossings violates 'no_extras' and 'connected' criteria. No text or labels are present, matching the brief. However, the complexity of the junction exceeds the specified 'simple' path.",
+      "connected": false,
+      "fittings_and_counts": true,
+      "isometric": true,
+      "no_extras": false,
+      "matches_brief": false,
+      "verdict": "RETRY",
+      "fix": "Redraw to show a single continuous path: start with a horizontal pipe, then attach one 90-degree elbow turning upward. Ensure no other pipes, bends, or crossings exist. Remove all occluded connections and ensure the path is unbroken and visually simple. Maintain isometric perspective and clean lines."
+    },
+    {
+      "id": "P002",
+      "reference": "RETRY",
+      "reason": "The image depicts a tangled, non-continuous structure resembling a woven basket or coil, not an industrial pipe arrangement. It lacks the specified U-shape formed by two 90-degree elbows. The visual is inconsistent with the brief's requirement for a clean, isometric piping diagram with no extras or labels. The structure is not a single continuous path and does not match the industrial engineering drafting aesthetic described.",
+      "connected": false,
+      "fittings_and_counts": false,
+      "isometric": false,
+      "no_extras": false,
+      "matches_brief": false,
+      "verdict": "RETRY",
+      "fix": "Redraw the image as a clean isometric U-shaped pipe assembly using exactly two 90-degree elbows, with no labels, no text, no dimensions, and no extras. Ensure the pipe forms a single continuous path and maintains industrial drafting aesthetics with thin precise black lines on a white background."
+    },
+    {
+      "id": "P003",
+      "reference": "RETRY",
+      "reason": "The illustration shows a single continuous path of industrial piping with a Z-shaped offset, formed by two 90-degree elbows connecting three straight pipe sections. The isometric perspective is consistent with diagonal axes and verticals where applicable. There are no detached parts, no unwanted elements, and no labels or text. The fittings are visually plausible in type, number, and orientation. All criteria are satisfied.",
+      "connected": true,
+      "fittings_and_counts": true,
+      "isometric": true,
+      "no_extras": true,
+      "matches_brief": true,
+      "verdict": "PASS",
+      "fix": ""
+    },
+    {
+      "id": "P004",
+      "reference": "PASS",
+      "reason": "The illustration shows a single continuous pipe path with one perpendicular branch connected by a tee fitting, consistent with the brief. The isometric perspective is maintained with consistent diagonal axes and verticals. No extras are present. The style is clean, black-and-white technical piping with no labels or text. All checks pass.",
+      "connected": true,
+      "fittings_and_counts": true,
+      "isometric": true,
+      "no_extras": true,
+      "matches_brief": true,
+      "verdict": "PASS",
+      "fix": ""
+    },
+    {
+      "id": "P005",
+      "reference": "PASS",
+      "reason": "The illustration shows a single continuous industrial pipe with a central manual gate valve and circular handwheel, rendered in isometric 3D perspective with thin black lines. The pipe runs from left to right, with the valve centered, and both ends are connected seamlessly. Fittings are visually plausible: the valve is mounted between two flanged pipe sections, each with visible bolts. The isometric perspective is consistent, with diagonal axes and verticals where applicable. No extras are present; no closed loops, bends, or crossings beyond the valve. The style matches the brief: black-and-white, clean white background, no labels or text. All checks pass.",
+      "connected": true,
+      "fittings_and_counts": true,
+      "isometric": true,
+      "no_extras": true,
+      "matches_brief": true,
+      "verdict": "PASS",
+      "fix": ""
+    },
+    {
+      "id": "P006",
+      "reference": "RETRY",
+      "reason": "The image shows a wireframe representation of a pipe with a concentric reducer, but it is not an isometric illustration as requested. The perspective is not isometric, and the style is not consistent with industrial piping drafting. There are no fittings or connections visible in the way described. The image does not match the brief for an isometric technical piping illustration.",
+      "connected": false,
+      "fittings_and_counts": false,
+      "isometric": false,
+      "no_extras": true,
+      "matches_brief": false,
+      "verdict": "RETRY",
+      "fix": "Redraw the image as an isometric 3D perspective with thin precise black lines, showing a horizontal industrial pipeline transitioning from a large pipe diameter to a smaller diameter through a concentric reducer. Ensure no labels, text, or dimensions are present. Use clean white background and industrial engineering drafting aesthetic."
+    },
+    {
+      "id": "P007",
+      "reference": "RETRY",
+      "reason": "The illustration shows two straight pipe sections connected by a pair of circular bolted flanges, forming a single continuous path. The isometric perspective is consistent with diagonal axes and verticals where applicable. There are no extras, no labels, and the style matches the brief. However, the flanges are visually complex and appear to have internal mechanical details that are not typical for a simple industrial piping connection. The brief specifies 'no labels, no text, no dimensions' and 'visually plausible types', which this image may not fully satisfy due to the detailed internal rendering of the flanges.",
+      "connected": true,
+      "fittings_and_counts": true,
+      "isometric": true,
+      "no_extras": true,
+      "matches_brief": false,
+      "verdict": "RETRY",
+      "fix": "Simplify the flange rendering to show only the basic circular bolted flange with minimal internal detail. Ensure the illustration remains clean and matches the industrial engineering drafting aesthetic without adding unnecessary complexity."
+    },
+    {
+      "id": "P008",
+      "reference": "RETRY",
+      "reason": "The illustration shows a single continuous path: a horizontal pipe turns 90 degrees via a visible elbow fitting into a vertical riser. Two distinct fittings are visible at the junction, each with a collar and internal structure consistent with industrial piping. The isometric perspective is consistent, with clear diagonal axes and vertical alignment of the riser. No extraneous elements, crossings, or closed loops are present. The style matches the brief: black-and-white, clean background, technical drafting aesthetic, no labels or text. All checks pass.",
+      "connected": true,
+      "fittings_and_counts": true,
+      "isometric": true,
+      "no_extras": true,
+      "matches_brief": true,
+      "verdict": "PASS",
+      "fix": ""
+    },
+    {
+      "id": "P009",
+      "reference": "RETRY",
+      "reason": "The illustration shows a single continuous path with two tee junctions, each feeding a perpendicular branch. Fittings are visually plausible: two tees and multiple pipe collars. The isometric perspective is consistent with diagonal axes and verticals. No extras are present. The style matches the brief: black-and-white, clean background, no labels or text. However, the image contains sketchy, non-industrial drafting lines and texture, which deviate from the requested 'thin precise black lines, industrial engineering drafting aesthetic'.",
+      "connected": true,
+      "fittings_and_counts": true,
+      "isometric": true,
+      "no_extras": true,
+      "matches_brief": false,
+      "verdict": "RETRY",
+      "fix": "Redraw with thin, precise black lines only, no sketchy textures or non-drafting lines. Ensure all lines are clean and consistent with industrial engineering drafting style. Remove any non-essential texture or shading."
+    },
+    {
+      "id": "P010",
+      "reference": "RETRY",
+      "reason": "The illustration depicts a complex, intertwined network of pipes with multiple bends, not a single continuous path as requested. The structure includes overlapping and crossing segments, violating the requirement for a single continuous path. Additionally, the visual complexity and interwoven nature suggest multiple disconnected components or closed loops, which are not permitted. The isometric perspective is present, but the overall structure does not meet the brief for a simple, single-path routing with four 90-degree elbows.",
+      "connected": false,
+      "fittings_and_counts": true,
+      "isometric": true,
+      "no_extras": false,
+      "matches_brief": false,
+      "verdict": "RETRY",
+      "fix": "Redraw the illustration to show a single continuous path composed of four 90-degree elbows, avoiding any crossings or closed loops. Ensure the path is clearly visible and follows a stepped, three-dimensional routing without interweaving or overlapping segments. Maintain isometric perspective and remove all extraneous elements."
+    }
+  ],
+  "denominator": 10,
+  "matches": 8,
+  "false_accepts": 2,
+  "false_rejects": 0,
+  "errors": 0
+}
